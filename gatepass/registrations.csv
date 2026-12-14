@@ -1,0 +1,34 @@
+name,email,year,branch
+Sample One,one@example.test,1,CSE
+sample one,ONE@example.test ,1,CSE
+Sample Two,two@example.test,2,ECE
+Aarav Sharma,aarav.sharma@example.test,1,CSE
+
+Priya Patel,priya.patel@example.test,2,ECE
+Rohan Verma,rohan.verma@example.test,3,ME
+Ananya Iyer,ananya.iyer@example.test,1,IT
+Vikram Singh,vikram.singh@example.test,4,CSE
+priya patel,PRIYA.PATEL@example.test,2,ECE
+Sneha Gupta,sneha.gupta@example.test,2,EEE
+Karan Malhotra,karan.malhotra@example.test,3,CE
+Neha Nair,neha.nair@example.test,1,CSE
+
+Arjun Reddy,arjun.reddy@example.test,2,ECE
+Divya Menon,divya.menon@example.test,4,IT
+Siddharth Joshi,siddharth.joshi@example.test,3,ME
+Meera Krishnan,meera.krishnan@example.test,1,CSE
+rohan verma,rohan.verma@example.test ,3,ME
+Aditya Kulkarni,aditya.kulkarni@example.test,2,EEE
+Pooja Deshmukh,pooja.deshmukh@example.test,3,CSE
+Rahul Chatterjee,rahul.chatterjee@example.test,4,ECE
+Kavya Rao,kavya.rao@example.test,1,IT
+,,,
+Nikhil Bansal,nikhil.bansal@example.test,2,CE
+Ishita Kapoor,ishita.kapoor@example.test,3,CSE
+Varun Agarwal,varun.agarwal@example.test,1,ECE
+Tanvi Saxena,tanvi.saxena@example.test,4,ME
+Karan Malhotra,karan.malhotra@example.test,3,CE
+Shreya Sen,shreya.sen@example.test,2,IT
+Manish Tiwari,manish.tiwari@example.test,3,EEE
+Riya Choudhary,riya.choudhary@example.test,1,CSE
+Akash Mishra,akash.mishra@example.test,4,ECE

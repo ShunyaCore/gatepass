@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GatePass · entry, made effortless</title>
+<meta name="description" content="Create event passes, share them with guests, and check everyone in with a phone.">
+<meta name="theme-color" content="#f6f5f1">
+<meta property="og:title" content="GatePass · entry, made effortless">
+<meta property="og:description" content="Create event passes, share them with guests, and check everyone in with a phone.">
+<meta property="og:image" content="assets/art/crowd.jpg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/oswald-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/gatepass.css">
+<script defer src="config.js"></script>
+<script defer src="vendor/supabase.js"></script>
+<script type="module" src="assets/js/organiser.js"></script>
+</head>
+<body class="wide">
+
+<main class="app">
+  <header class="mast">
+    <a class="logo ink" href="./" id="home">Gate Pass</a>
+    <span class="mast-role" id="role">Organiser</span>
+  </header>
+  <div id="view" aria-live="polite">
+    <div class="skeleton" style="height:420px"></div>
+  </div>
+  <footer class="foot">
+    <span>Made by Yatharth Ladkat · GatePass</span>
+  </footer>
+  <div class="scallops inked" aria-hidden="true"></div>
+</main>
+</body>
+</html>
